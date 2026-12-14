@@ -198,7 +198,7 @@
         function loadDocuments() {
             documentsRequest?.abort();
             documentsRequest = $.ajax({
-                url: '{{ route("admin.call-records.documents") }}',
+                url: @json(route('admin.call-records.documents')),
                 method: 'GET',
                 data: { ...appliedFilters, page: documentsPage },
                 success: function (response) {
@@ -314,7 +314,7 @@
 
             callRecordsRequest?.abort();
             callRecordsRequest = $.ajax({
-                url: '{{ route("admin.call-records.data") }}
+                url: @json(route('admin.call-records.data')),
                 method: 'GET',
                 data: {
                     ...appliedFilters,
