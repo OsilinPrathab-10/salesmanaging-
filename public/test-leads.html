@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Leads AJAX</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <h1>Testing Leads AJAX</h1>
+    <button id="testBtn">Load Leads</button>
+    <div id="result"></div>
+
+    <script>
+        $('#testBtn').click(function() {
+            console.log('Button clicked');
+            $.ajax({
+                url: '/admin/leads',
+                method: 'GET',
+                headers: {
+                    'X-Requested-With': 'XMLHttpRequest'
+                },
+                success: function(response) {
+                    console.log('Success:', response);
+                    $('#result').html('<pre>' + JSON.stringify(response, null, 2) + '</pre>');
+                },
+                error: function(xhr, status, error) {
+                    console.error('Error:', status, error);
+                    $('#result').html('Error: ' + status + ' - ' + error);
+                }
+            });
+        });
+    </script>
+</body>
+</html>

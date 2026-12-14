@@ -1,0 +1,1230 @@
+[
+    {
+        "id": 101,
+        "name": "India",
+        "iso3": "IND",
+        "iso2": "IN",
+        "numeric_code": "356",
+        "phonecode": "91",
+        "capital": "New Delhi",
+        "currency": "INR",
+        "currency_name": "Indian rupee",
+        "currency_symbol": "₹",
+        "tld": ".in",
+        "native": "भारत",
+        "region": "Asia",
+        "subregion": "Southern Asia",
+        "nationality": "Indian",
+        "timezones": [
+            {
+                "zoneName": "Asia/Kolkata",
+                "gmtOffset": 19800,
+                "gmtOffsetName": "UTC+05:30",
+                "abbreviation": "IST",
+                "tzName": "Indian Standard Time"
+            }
+        ],
+        "latitude": "20.00000000",
+        "longitude": "77.00000000",
+        "emoji": "🇮🇳",
+        "emojiU": "U+1F1EE U+1F1F3",
+        "states": [
+            {
+                "id": 4023,
+                "name": "Andaman and Nicobar Islands",
+                "state_code": "AN",
+                "type": "Union territory",
+                "cities": [
+                    {
+                        "id": 57589,
+                        "name": "Port Blair"
+                    },
+                    {
+                        "id": 57590,
+                        "name": "Diglipur"
+                    },
+                    {
+                        "id": 57591,
+                        "name": "Rangat"
+                    }
+                ]
+            },
+            {
+                "id": 4017,
+                "name": "Andhra Pradesh",
+                "state_code": "AP",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57698,
+                        "name": "Visakhapatnam"
+                    },
+                    {
+                        "id": 57699,
+                        "name": "Vijayawada"
+                    },
+                    {
+                        "id": 57700,
+                        "name": "Guntur"
+                    },
+                    {
+                        "id": 57701,
+                        "name": "Nellore"
+                    },
+                    {
+                        "id": 57702,
+                        "name": "Kurnool"
+                    },
+                    {
+                        "id": 57703,
+                        "name": "Rajahmundry"
+                    },
+                    {
+                        "id": 57704,
+                        "name": "Kakinada"
+                    },
+                    {
+                        "id": 57705,
+                        "name": "Tirupati"
+                    },
+                    {
+                        "id": 57706,
+                        "name": "Anantapur"
+                    },
+                    {
+                        "id": 57707,
+                        "name": "Kadapa"
+                    }
+                ]
+            },
+            {
+                "id": 4024,
+                "name": "Arunachal Pradesh",
+                "state_code": "AR",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57592,
+                        "name": "Itanagar"
+                    },
+                    {
+                        "id": 57593,
+                        "name": "Naharlagun"
+                    },
+                    {
+                        "id": 57594,
+                        "name": "Pasighat"
+                    },
+                    {
+                        "id": 57595,
+                        "name": "Tawang"
+                    }
+                ]
+            },
+            {
+                "id": 4027,
+                "name": "Assam",
+                "state_code": "AS",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57596,
+                        "name": "Guwahati"
+                    },
+                    {
+                        "id": 57597,
+                        "name": "Silchar"
+                    },
+                    {
+                        "id": 57598,
+                        "name": "Dibrugarh"
+                    },
+                    {
+                        "id": 57599,
+                        "name": "Jorhat"
+                    },
+                    {
+                        "id": 57600,
+                        "name": "Nagaon"
+                    },
+                    {
+                        "id": 57601,
+                        "name": "Tinsukia"
+                    },
+                    {
+                        "id": 57602,
+                        "name": "Tezpur"
+                    }
+                ]
+            },
+            {
+                "id": 4037,
+                "name": "Bihar",
+                "state_code": "BR",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57603,
+                        "name": "Patna"
+                    },
+                    {
+                        "id": 57604,
+                        "name": "Gaya"
+                    },
+                    {
+                        "id": 57605,
+                        "name": "Bhagalpur"
+                    },
+                    {
+                        "id": 57606,
+                        "name": "Muzaffarpur"
+                    },
+                    {
+                        "id": 57607,
+                        "name": "Darbhanga"
+                    },
+                    {
+                        "id": 57608,
+                        "name": "Purnia"
+                    },
+                    {
+                        "id": 57609,
+                        "name": "Bihar Sharif"
+                    },
+                    {
+                        "id": 57610,
+                        "name": "Arrah"
+                    }
+                ]
+            },
+            {
+                "id": 4031,
+                "name": "Chandigarh",
+                "state_code": "CH",
+                "type": "Union territory",
+                "cities": [
+                    {
+                        "id": 57611,
+                        "name": "Chandigarh"
+                    }
+                ]
+            },
+            {
+                "id": 4040,
+                "name": "Chhattisgarh",
+                "state_code": "CT",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57612,
+                        "name": "Raipur"
+                    },
+                    {
+                        "id": 57613,
+                        "name": "Bhilai"
+                    },
+                    {
+                        "id": 57614,
+                        "name": "Bilaspur"
+                    },
+                    {
+                        "id": 57615,
+                        "name": "Korba"
+                    },
+                    {
+                        "id": 57616,
+                        "name": "Durg"
+                    },
+                    {
+                        "id": 57617,
+                        "name": "Rajnandgaon"
+                    }
+                ]
+            },
+            {
+                "id": 4033,
+                "name": "Dadra and Nagar Haveli and Daman and Diu",
+                "state_code": "DH",
+                "type": "Union territory",
+                "cities": [
+                    {
+                        "id": 57618,
+                        "name": "Daman"
+                    },
+                    {
+                        "id": 57619,
+                        "name": "Diu"
+                    },
+                    {
+                        "id": 57620,
+                        "name": "Silvassa"
+                    }
+                ]
+            },
+            {
+                "id": 4021,
+                "name": "Delhi",
+                "state_code": "DL",
+                "type": "Union territory",
+                "cities": [
+                    {
+                        "id": 57621,
+                        "name": "New Delhi"
+                    },
+                    {
+                        "id": 57622,
+                        "name": "Delhi"
+                    },
+                    {
+                        "id": 57623,
+                        "name": "Dwarka"
+                    },
+                    {
+                        "id": 57624,
+                        "name": "Rohini"
+                    },
+                    {
+                        "id": 57625,
+                        "name": "Karol Bagh"
+                    }
+                ]
+            },
+            {
+                "id": 4009,
+                "name": "Goa",
+                "state_code": "GA",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57626,
+                        "name": "Panaji"
+                    },
+                    {
+                        "id": 57627,
+                        "name": "Margao"
+                    },
+                    {
+                        "id": 57628,
+                        "name": "Vasco da Gama"
+                    },
+                    {
+                        "id": 57629,
+                        "name": "Mapusa"
+                    },
+                    {
+                        "id": 57630,
+                        "name": "Ponda"
+                    }
+                ]
+            },
+            {
+                "id": 4030,
+                "name": "Gujarat",
+                "state_code": "GJ",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57631,
+                        "name": "Ahmedabad"
+                    },
+                    {
+                        "id": 57632,
+                        "name": "Surat"
+                    },
+                    {
+                        "id": 57633,
+                        "name": "Vadodara"
+                    },
+                    {
+                        "id": 57634,
+                        "name": "Rajkot"
+                    },
+                    {
+                        "id": 57635,
+                        "name": "Bhavnagar"
+                    },
+                    {
+                        "id": 57636,
+                        "name": "Jamnagar"
+                    },
+                    {
+                        "id": 57637,
+                        "name": "Junagadh"
+                    },
+                    {
+                        "id": 57638,
+                        "name": "Gandhinagar"
+                    },
+                    {
+                        "id": 57639,
+                        "name": "Anand"
+                    },
+                    {
+                        "id": 57640,
+                        "name": "Nadiad"
+                    }
+                ]
+            },
+            {
+                "id": 4007,
+                "name": "Haryana",
+                "state_code": "HR",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57641,
+                        "name": "Faridabad"
+                    },
+                    {
+                        "id": 57642,
+                        "name": "Gurgaon"
+                    },
+                    {
+                        "id": 57643,
+                        "name": "Hisar"
+                    },
+                    {
+                        "id": 57644,
+                        "name": "Rohtak"
+                    },
+                    {
+                        "id": 57645,
+                        "name": "Panipat"
+                    },
+                    {
+                        "id": 57646,
+                        "name": "Karnal"
+                    },
+                    {
+                        "id": 57647,
+                        "name": "Sonipat"
+                    },
+                    {
+                        "id": 57648,
+                        "name": "Ambala"
+                    }
+                ]
+            },
+            {
+                "id": 4020,
+                "name": "Himachal Pradesh",
+                "state_code": "HP",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57649,
+                        "name": "Shimla"
+                    },
+                    {
+                        "id": 57650,
+                        "name": "Dharamshala"
+                    },
+                    {
+                        "id": 57651,
+                        "name": "Solan"
+                    },
+                    {
+                        "id": 57652,
+                        "name": "Mandi"
+                    },
+                    {
+                        "id": 57653,
+                        "name": "Kullu"
+                    },
+                    {
+                        "id": 57654,
+                        "name": "Manali"
+                    }
+                ]
+            },
+            {
+                "id": 4029,
+                "name": "Jammu and Kashmir",
+                "state_code": "JK",
+                "type": "Union territory",
+                "cities": [
+                    {
+                        "id": 57655,
+                        "name": "Srinagar"
+                    },
+                    {
+                        "id": 57656,
+                        "name": "Jammu"
+                    },
+                    {
+                        "id": 57657,
+                        "name": "Anantnag"
+                    },
+                    {
+                        "id": 57658,
+                        "name": "Baramulla"
+                    },
+                    {
+                        "id": 57659,
+                        "name": "Udhampur"
+                    }
+                ]
+            },
+            {
+                "id": 4025,
+                "name": "Jharkhand",
+                "state_code": "JH",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57660,
+                        "name": "Ranchi"
+                    },
+                    {
+                        "id": 57661,
+                        "name": "Jamshedpur"
+                    },
+                    {
+                        "id": 57662,
+                        "name": "Dhanbad"
+                    },
+                    {
+                        "id": 57663,
+                        "name": "Bokaro"
+                    },
+                    {
+                        "id": 57664,
+                        "name": "Deoghar"
+                    },
+                    {
+                        "id": 57665,
+                        "name": "Hazaribagh"
+                    }
+                ]
+            },
+            {
+                "id": 4026,
+                "name": "Karnataka",
+                "state_code": "KA",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57666,
+                        "name": "Bangalore"
+                    },
+                    {
+                        "id": 57667,
+                        "name": "Mysore"
+                    },
+                    {
+                        "id": 57668,
+                        "name": "Hubli"
+                    },
+                    {
+                        "id": 57669,
+                        "name": "Mangalore"
+                    },
+                    {
+                        "id": 57670,
+                        "name": "Belgaum"
+                    },
+                    {
+                        "id": 57671,
+                        "name": "Gulbarga"
+                    },
+                    {
+                        "id": 57672,
+                        "name": "Davangere"
+                    },
+                    {
+                        "id": 57673,
+                        "name": "Bellary"
+                    },
+                    {
+                        "id": 57674,
+                        "name": "Tumkur"
+                    },
+                    {
+                        "id": 57675,
+                        "name": "Shimoga"
+                    }
+                ]
+            },
+            {
+                "id": 4028,
+                "name": "Kerala",
+                "state_code": "KL",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57676,
+                        "name": "Thiruvananthapuram"
+                    },
+                    {
+                        "id": 57677,
+                        "name": "Kochi"
+                    },
+                    {
+                        "id": 57678,
+                        "name": "Kozhikode"
+                    },
+                    {
+                        "id": 57679,
+                        "name": "Thrissur"
+                    },
+                    {
+                        "id": 57680,
+                        "name": "Kollam"
+                    },
+                    {
+                        "id": 57681,
+                        "name": "Palakkad"
+                    },
+                    {
+                        "id": 57682,
+                        "name": "Alappuzha"
+                    },
+                    {
+                        "id": 57683,
+                        "name": "Kannur"
+                    },
+                    {
+                        "id": 57684,
+                        "name": "Kottayam"
+                    },
+                    {
+                        "id": 57685,
+                        "name": "Malappuram"
+                    }
+                ]
+            },
+            {
+                "id": 4852,
+                "name": "Ladakh",
+                "state_code": "LA",
+                "type": "Union territory",
+                "cities": [
+                    {
+                        "id": 57686,
+                        "name": "Leh"
+                    },
+                    {
+                        "id": 57687,
+                        "name": "Kargil"
+                    }
+                ]
+            },
+            {
+                "id": 4852,
+                "name": "Lakshadweep",
+                "state_code": "LD",
+                "type": "Union territory",
+                "cities": [
+                    {
+                        "id": 57688,
+                        "name": "Kavaratti"
+                    }
+                ]
+            },
+            {
+                "id": 4039,
+                "name": "Madhya Pradesh",
+                "state_code": "MP",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57689,
+                        "name": "Indore"
+                    },
+                    {
+                        "id": 57690,
+                        "name": "Bhopal"
+                    },
+                    {
+                        "id": 57691,
+                        "name": "Jabalpur"
+                    },
+                    {
+                        "id": 57692,
+                        "name": "Gwalior"
+                    },
+                    {
+                        "id": 57693,
+                        "name": "Ujjain"
+                    },
+                    {
+                        "id": 57694,
+                        "name": "Sagar"
+                    },
+                    {
+                        "id": 57695,
+                        "name": "Dewas"
+                    },
+                    {
+                        "id": 57696,
+                        "name": "Satna"
+                    },
+                    {
+                        "id": 57697,
+                        "name": "Ratlam"
+                    }
+                ]
+            },
+            {
+                "id": 4008,
+                "name": "Maharashtra",
+                "state_code": "MH",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57708,
+                        "name": "Mumbai"
+                    },
+                    {
+                        "id": 57709,
+                        "name": "Pune"
+                    },
+                    {
+                        "id": 57710,
+                        "name": "Nagpur"
+                    },
+                    {
+                        "id": 57711,
+                        "name": "Thane"
+                    },
+                    {
+                        "id": 57712,
+                        "name": "Nashik"
+                    },
+                    {
+                        "id": 57713,
+                        "name": "Aurangabad"
+                    },
+                    {
+                        "id": 57714,
+                        "name": "Solapur"
+                    },
+                    {
+                        "id": 57715,
+                        "name": "Kolhapur"
+                    },
+                    {
+                        "id": 57716,
+                        "name": "Amravati"
+                    },
+                    {
+                        "id": 57717,
+                        "name": "Navi Mumbai"
+                    },
+                    {
+                        "id": 57718,
+                        "name": "Sangli"
+                    },
+                    {
+                        "id": 57719,
+                        "name": "Jalgaon"
+                    }
+                ]
+            },
+            {
+                "id": 4010,
+                "name": "Manipur",
+                "state_code": "MN",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57720,
+                        "name": "Imphal"
+                    },
+                    {
+                        "id": 57721,
+                        "name": "Thoubal"
+                    },
+                    {
+                        "id": 57722,
+                        "name": "Bishnupur"
+                    }
+                ]
+            },
+            {
+                "id": 4006,
+                "name": "Meghalaya",
+                "state_code": "ML",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57723,
+                        "name": "Shillong"
+                    },
+                    {
+                        "id": 57724,
+                        "name": "Tura"
+                    },
+                    {
+                        "id": 57725,
+                        "name": "Nongstoin"
+                    }
+                ]
+            },
+            {
+                "id": 4036,
+                "name": "Mizoram",
+                "state_code": "MZ",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57726,
+                        "name": "Aizawl"
+                    },
+                    {
+                        "id": 57727,
+                        "name": "Lunglei"
+                    },
+                    {
+                        "id": 57728,
+                        "name": "Champhai"
+                    }
+                ]
+            },
+            {
+                "id": 4018,
+                "name": "Nagaland",
+                "state_code": "NL",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57729,
+                        "name": "Kohima"
+                    },
+                    {
+                        "id": 57730,
+                        "name": "Dimapur"
+                    },
+                    {
+                        "id": 57731,
+                        "name": "Mokokchung"
+                    }
+                ]
+            },
+            {
+                "id": 4013,
+                "name": "Odisha",
+                "state_code": "OR",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57732,
+                        "name": "Bhubaneswar"
+                    },
+                    {
+                        "id": 57733,
+                        "name": "Cuttack"
+                    },
+                    {
+                        "id": 57734,
+                        "name": "Rourkela"
+                    },
+                    {
+                        "id": 57735,
+                        "name": "Brahmapur"
+                    },
+                    {
+                        "id": 57736,
+                        "name": "Sambalpur"
+                    },
+                    {
+                        "id": 57737,
+                        "name": "Puri"
+                    },
+                    {
+                        "id": 57738,
+                        "name": "Balasore"
+                    }
+                ]
+            },
+            {
+                "id": 4011,
+                "name": "Puducherry",
+                "state_code": "PY",
+                "type": "Union territory",
+                "cities": [
+                    {
+                        "id": 57739,
+                        "name": "Puducherry"
+                    },
+                    {
+                        "id": 57740,
+                        "name": "Karaikal"
+                    },
+                    {
+                        "id": 57741,
+                        "name": "Mahe"
+                    },
+                    {
+                        "id": 57742,
+                        "name": "Yanam"
+                    }
+                ]
+            },
+            {
+                "id": 4015,
+                "name": "Punjab",
+                "state_code": "PB",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57743,
+                        "name": "Ludhiana"
+                    },
+                    {
+                        "id": 57744,
+                        "name": "Amritsar"
+                    },
+                    {
+                        "id": 57745,
+                        "name": "Jalandhar"
+                    },
+                    {
+                        "id": 57746,
+                        "name": "Patiala"
+                    },
+                    {
+                        "id": 57747,
+                        "name": "Bathinda"
+                    },
+                    {
+                        "id": 57748,
+                        "name": "Mohali"
+                    },
+                    {
+                        "id": 57749,
+                        "name": "Pathankot"
+                    },
+                    {
+                        "id": 57750,
+                        "name": "Hoshiarpur"
+                    }
+                ]
+            },
+            {
+                "id": 4014,
+                "name": "Rajasthan",
+                "state_code": "RJ",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57751,
+                        "name": "Jaipur"
+                    },
+                    {
+                        "id": 57752,
+                        "name": "Jodhpur"
+                    },
+                    {
+                        "id": 57753,
+                        "name": "Kota"
+                    },
+                    {
+                        "id": 57754,
+                        "name": "Bikaner"
+                    },
+                    {
+                        "id": 57755,
+                        "name": "Udaipur"
+                    },
+                    {
+                        "id": 57756,
+                        "name": "Ajmer"
+                    },
+                    {
+                        "id": 57757,
+                        "name": "Bhilwara"
+                    },
+                    {
+                        "id": 57758,
+                        "name": "Alwar"
+                    },
+                    {
+                        "id": 57759,
+                        "name": "Bharatpur"
+                    },
+                    {
+                        "id": 57760,
+                        "name": "Sikar"
+                    }
+                ]
+            },
+            {
+                "id": 4034,
+                "name": "Sikkim",
+                "state_code": "SK",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57761,
+                        "name": "Gangtok"
+                    },
+                    {
+                        "id": 57762,
+                        "name": "Namchi"
+                    },
+                    {
+                        "id": 57763,
+                        "name": "Gyalshing"
+                    }
+                ]
+            },
+            {
+                "id": 4035,
+                "name": "Tamil Nadu",
+                "state_code": "TN",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57764,
+                        "name": "Chennai"
+                    },
+                    {
+                        "id": 57765,
+                        "name": "Coimbatore"
+                    },
+                    {
+                        "id": 57766,
+                        "name": "Madurai"
+                    },
+                    {
+                        "id": 57767,
+                        "name": "Tiruchirappalli"
+                    },
+                    {
+                        "id": 57768,
+                        "name": "Salem"
+                    },
+                    {
+                        "id": 57769,
+                        "name": "Tirunelveli"
+                    },
+                    {
+                        "id": 57770,
+                        "name": "Tiruppur"
+                    },
+                    {
+                        "id": 57771,
+                        "name": "Vellore"
+                    },
+                    {
+                        "id": 57772,
+                        "name": "Erode"
+                    },
+                    {
+                        "id": 57773,
+                        "name": "Thoothukudi"
+                    },
+                    {
+                        "id": 57774,
+                        "name": "Dindigul"
+                    },
+                    {
+                        "id": 57775,
+                        "name": "Thanjavur"
+                    }
+                ]
+            },
+            {
+                "id": 4012,
+                "name": "Telangana",
+                "state_code": "TG",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57776,
+                        "name": "Hyderabad"
+                    },
+                    {
+                        "id": 57777,
+                        "name": "Warangal"
+                    },
+                    {
+                        "id": 57778,
+                        "name": "Nizamabad"
+                    },
+                    {
+                        "id": 57779,
+                        "name": "Khammam"
+                    },
+                    {
+                        "id": 57780,
+                        "name": "Karimnagar"
+                    },
+                    {
+                        "id": 57781,
+                        "name": "Ramagundam"
+                    },
+                    {
+                        "id": 57782,
+                        "name": "Mahbubnagar"
+                    }
+                ]
+            },
+            {
+                "id": 4038,
+                "name": "Tripura",
+                "state_code": "TR",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57783,
+                        "name": "Agartala"
+                    },
+                    {
+                        "id": 57784,
+                        "name": "Udaipur"
+                    },
+                    {
+                        "id": 57785,
+                        "name": "Dharmanagar"
+                    }
+                ]
+            },
+            {
+                "id": 4022,
+                "name": "Uttar Pradesh",
+                "state_code": "UP",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57786,
+                        "name": "Lucknow"
+                    },
+                    {
+                        "id": 57787,
+                        "name": "Kanpur"
+                    },
+                    {
+                        "id": 57788,
+                        "name": "Ghaziabad"
+                    },
+                    {
+                        "id": 57789,
+                        "name": "Agra"
+                    },
+                    {
+                        "id": 57790,
+                        "name": "Meerut"
+                    },
+                    {
+                        "id": 57791,
+                        "name": "Varanasi"
+                    },
+                    {
+                        "id": 57792,
+                        "name": "Allahabad"
+                    },
+                    {
+                        "id": 57793,
+                        "name": "Bareilly"
+                    },
+                    {
+                        "id": 57794,
+                        "name": "Aligarh"
+                    },
+                    {
+                        "id": 57795,
+                        "name": "Moradabad"
+                    },
+                    {
+                        "id": 57796,
+                        "name": "Saharanpur"
+                    },
+                    {
+                        "id": 57797,
+                        "name": "Gorakhpur"
+                    },
+                    {
+                        "id": 57798,
+                        "name": "Noida"
+                    },
+                    {
+                        "id": 57799,
+                        "name": "Firozabad"
+                    }
+                ]
+            },
+            {
+                "id": 4016,
+                "name": "Uttarakhand",
+                "state_code": "UK",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57800,
+                        "name": "Dehradun"
+                    },
+                    {
+                        "id": 57801,
+                        "name": "Haridwar"
+                    },
+                    {
+                        "id": 57802,
+                        "name": "Roorkee"
+                    },
+                    {
+                        "id": 57803,
+                        "name": "Haldwani"
+                    },
+                    {
+                        "id": 57804,
+                        "name": "Rudrapur"
+                    },
+                    {
+                        "id": 57805,
+                        "name": "Kashipur"
+                    }
+                ]
+            },
+            {
+                "id": 4853,
+                "name": "West Bengal",
+                "state_code": "WB",
+                "type": "state",
+                "cities": [
+                    {
+                        "id": 57806,
+                        "name": "Kolkata"
+                    },
+                    {
+                        "id": 57807,
+                        "name": "Asansol"
+                    },
+                    {
+                        "id": 57808,
+                        "name": "Siliguri"
+                    },
+                    {
+                        "id": 57809,
+                        "name": "Durgapur"
+                    },
+                    {
+                        "id": 57810,
+                        "name": "Bardhaman"
+                    },
+                    {
+                        "id": 57811,
+                        "name": "Malda"
+                    },
+                    {
+                        "id": 57812,
+                        "name": "Baharampur"
+                    },
+                    {
+                        "id": 57813,
+                        "name": "Habra"
+                    },
+                    {
+                        "id": 57814,
+                        "name": "Kharagpur"
+                    },
+                    {
+                        "id": 57815,
+                        "name": "Darjeeling"
+                    }
+                ]
+            }
+        ]
+    }
+]
